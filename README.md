@@ -15,3 +15,12 @@ Copy the folders you want into `~/.claude/skills/` (user level) or `<project>/.c
 ```bash
 cp -r skills/* ~/.claude/skills/
 ```
+
+## Video and screenwriting skills (added 2026-12)
+
+| Skills | Source | License |
+|---|---|---|
+| `remotion-*` (14) | https://github.com/remotion-dev/skills | See `remotion-license` skill. Remotion is free for individuals and small teams; larger companies need a license. |
+| `remotion-shorts-skill` | https://github.com/social-media-skills/remotion-shorts-skill | MIT (`licenses/`) |
+| `screenwriting`, `screenwriting-beats`, `-character`, `-export`, `-ingest`, `-lint`, `-reimagine`, `-refactor` | https://github.com/e06084/claude-screenwriting | MIT (`licenses/`) |
+| `sw-workflow`, `sw-story-structure`, `sw-scene-craft`, `sw-dialogue`, `sw-character-conflict`, `sw-premise-theme`, `sw-genre-anatomy`, `sw-format-adaptation` | https://github.com/jtydhr88/screenwriting-skills (subset) | MIT (`licenses/`) |
